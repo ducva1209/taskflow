@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="TaskFlow – quản lý công việc cá nhân đơn giản: Today, Lịch, Inbox ghi nhanh.">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="TaskFlow">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+  <title>TaskFlow</title>
+</head>
+<body data-route="today">
+  <div id="splash"><img src="icons/icon-192.png" alt=""><div>TaskFlow</div></div>
+  <nav class="nav" id="nav" aria-label="Điều hướng chính"></nav>
+  <main id="main"></main>
+  <button class="fab" id="fab" data-act="new" aria-label="Thêm công việc">
+    <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+  </button>
+  <div id="toast-root" aria-live="polite"></div>
+  <div id="sheet-root"></div>
+  <noscript>TaskFlow cần JavaScript để hoạt động.</noscript>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
